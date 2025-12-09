@@ -17,6 +17,8 @@
 
    GEMINI_MODEL=gemini-2.5-flash
 
+   Atau File `.env copy` ubah menjadi ".env"
+
    # Opsional (default: 3000)
    PORT=3000
    ```
